@@ -1,16 +1,17 @@
-# OS files
-Thumbs.db
-.DS_Store
-
-# Build and temporary files
-bin/
-obj/
-dist/
+__pycache__/
+*.py[cod]
+*.egg-info/
 build/
-*.tmp
-*.log
-
-# Video converter output
-output/
-converted/
+dist/
+*.spec
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.idea/
+.vscode/
 *.part
+*.mp4
+*.mov
+vendor/ffmpeg/*
+!vendor/ffmpeg/README.md

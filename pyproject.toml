@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "videoconverter"
+version = "0.2.0"
+description = "Batch-convert .mov videos to .mp4 (fast, no re-encode when possible) with a minimal Windows GUI."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = []   # standard library only; FFmpeg is an external program
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.5"]
+build = ["pyinstaller>=6"]
+
+[project.scripts]
+videoconverter = "videoconverter.cli:main"
+
+[project.gui-scripts]
+videoconverter-gui = "videoconverter.gui:run"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM"]
