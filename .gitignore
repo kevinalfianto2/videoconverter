@@ -1,0 +1,16 @@
+# OS files
+Thumbs.db
+.DS_Store
+
+# Build and temporary files
+bin/
+obj/
+dist/
+build/
+*.tmp
+*.log
+
+# Video converter output
+output/
+converted/
+*.part
